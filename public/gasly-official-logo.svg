@@ -1,0 +1,16 @@
+<svg width="780" height="300" viewBox="0 0 780 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">GASLYGO official logo</title>
+  <desc id="description">GASLYGO in official green with a yellow flame accent and the tagline Gas. Delivered.</desc>
+  <rect width="780" height="300" rx="18" fill="#FFFFFF"/>
+  <g>
+    <!-- Official GASLYGO green wordmark -->
+    <text x="390" y="162" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="104" font-weight="900" letter-spacing="-5" fill="#00843D">GASLYGO</text>
+    <!-- Official yellow flame accent -->
+    <g transform="translate(-42 8) scale(0.82)">
+      <path d="M432 28C404 59 416 83 430 97C433 78 446 68 443 48C466 68 475 92 466 112C461 124 449 133 436 138C449 118 440 105 430 95C414 79 411 52 432 28Z" fill="#FDB913"/>
+      <path d="M436 71C425 87 428 100 437 108C440 97 448 91 446 79C456 90 459 104 454 114C451 120 445 125 438 128C445 115 441 107 436 102C429 95 428 82 436 71Z" fill="#FFF8D9"/>
+    </g>
+    <!-- Official tagline -->
+    <text x="390" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="400" letter-spacing="9" fill="#5F6368">Gas. Delivered.</text>
+  </g>
+</svg>
